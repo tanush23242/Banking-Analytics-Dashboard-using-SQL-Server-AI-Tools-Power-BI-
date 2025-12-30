@@ -146,7 +146,6 @@ This demonstrates how AI can **speed up BI development** without replacing core 
 | Total Balance by Account Type | Savings vs Current account balance | Clustered Column Chart |
 | Inactive Accounts | Accounts with no recent transactions | Line Chart / Table |
 
-<img width="1501" height="807" alt="Image" src="https://github.com/user-attachments/assets/1372e410-3247-4a73-9354-6e6c3e7ee277" />
 ---
 
 ### Page 2: Customer & Account Insights
@@ -237,6 +236,8 @@ CALCULATE(
 - Identification of inactive accounts  
 
  **Focus:** Transaction behavior and account health
+ 
+<img width="1501" height="807" alt="Image" src="https://github.com/user-attachments/assets/1372e410-3247-4a73-9354-6e6c3e7ee277" />
 
 ---
 
@@ -248,6 +249,8 @@ CALCULATE(
 - Geographic customer spread  
 
  **Focus:** Customer profiling and segmentation
+ 
+<img width="1495" height="835" alt="Image" src="https://github.com/user-attachments/assets/01b6124c-e7d3-452c-96f0-6e947ac4fa71" />
 
 ---
 
